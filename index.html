@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>jQuery Toepassing</title>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f2f2f2;
+        }
+
+        h1 {
+            margin-top: 30px;
+        }
+
+        #box {
+            width: 300px;
+            height: 200px;
+            background-color: steelblue;
+            color: white;
+            margin: 30px auto;
+            line-height: 200px;
+            font-size: 24px;
+            border-radius: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            background-color: #1f4e79;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #3c78b5;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Mijn jQuery Toepassing</h1>
+
+    <button id="verberg">Verberg</button>
+    <button id="toon">Toon</button>
+    <button id="fade">Fade Effect</button>
+
+    <div id="box">
+        Hallo Thurston!
+    </div>
+
+    <script>
+
+        // Verberg element
+        $("#verberg").click(function() {
+            $("#box").hide();
+        });
+
+        // Toon element
+        $("#toon").click(function() {
+            $("#box").show();
+        });
+
+        // Fade effect
+        $("#fade").click(function() {
+            $("#box").fadeToggle();
+        });
+
+    </script>
+
+</body>
+</html>
